@@ -1,0 +1,17 @@
+{
+  "weeks": [
+    {
+      "week_number": 1,
+      "topics": [
+        "data structure"
+      ],
+      "hours": 2,
+      "priority": "high"
+    }
+  ],
+  "exam_date": "2026-01-21",
+  "generated_date": "2026-01-07",
+  "total_weeks": 1,
+  "hours_per_week": 2,
+  "total_topics": 1
+}
